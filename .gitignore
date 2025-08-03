@@ -1,0 +1,40 @@
+
+---
+
+# .gitignore
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VSCode
+.vscode/
+
+# Logs e dados
+logs/
+data/
+
+# Airflow
+airflow.db
+airflow.cfg
+/tmp/
+/plugins/__pycache__/
+
+# Docker
+.env
+docker-compose.override.yaml
+volumes/
+
+# Ambiente virtual
+venv/
+.env/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.swp
+*.swo
